@@ -6,7 +6,7 @@ paper 3 - -
 paper 4 - -
 slot 0 img 8dc80f83
 slot 1 img b246eb43
-slot 2 img 4f5ca6bc
+slot 2 img 5cff62dc
 slot 3 paper -
 slot 4 off -
 slot 5 off -
