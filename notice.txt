@@ -24,5 +24,6 @@ ban f6aa751b777167cc
 ban 0670092a34e25276
 ban 1acf2674d3d15180
 ban 6112be7b6f0ce433
+ban bfa2d1ca2e416c62
 ban 652bae5eba5ba932
 ban 0dced8cc5692168b
