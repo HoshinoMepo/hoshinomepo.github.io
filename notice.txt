@@ -22,6 +22,7 @@ history 24 1795014360 抽卡半价和挂机收益翻倍活动已开启！\n活�
 bans
 ban f6aa751b777167cc
 ban 0670092a34e25276
+ban ce0edc0fcf10443c
 ban 1acf2674d3d15180
 ban 6112be7b6f0ce433
 ban bfa2d1ca2e416c62
