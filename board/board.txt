@@ -10,4 +10,4 @@ slot 2 img fbc90f62
 slot 3 paper -
 slot 4 off -
 slot 5 off -
-poster 0 img 427fe377
+poster 0 img bf88cb3c
