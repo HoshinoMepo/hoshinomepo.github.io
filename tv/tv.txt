@@ -1,0 +1,3 @@
+# StarNight Bar carousel TV posters: count <n>, then atlas <index> <version>
+count 1
+atlas 0 a7619011
