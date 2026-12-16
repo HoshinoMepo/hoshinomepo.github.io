@@ -1,6 +1,6 @@
 # StarNight Bar poster frames: slots <numbers that have a poster>, then atlas <index> <version or ->
 slots 1 2 3 4 5 6
-atlas 0 781d92c8
+atlas 0 65e1ce93
 atlas 1 -
 atlas 2 -
 atlas 3 -
