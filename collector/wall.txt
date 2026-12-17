@@ -1,8 +1,8 @@
 # StarNight Bar collector wall (members.ps1 wall): grid <cols> <rows>, rows <4 counts>, atlas <k> <version> | baked, then card<TAB>id<TAB>card<TAB>player
 grid 12 4
-rows 20 20 20 20
-atlas 0 8db3cef9
-atlas 1 eb0bb195
+rows 21 20 20 20
+atlas 0 3409e44d
+atlas 1 d6ca4c9a
 card	188208824	星币IX	_Arima_
 card	846606291	皇帝	木 の 蜜
 card	205532362	恋人	SharKey_* ˊωˋ *
@@ -83,3 +83,4 @@ card	838560641	愚者	LinkBreak
 card	1079400789	正义	角角ya
 card	1355741455	光暗裁决	LuffyzZz
 card	1329510325	倒吊人	七草叶弌
+card	326556646	死神	羊羊羊~
