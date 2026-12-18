@@ -1,0 +1,47 @@
+# 2026-12-19 主人：「这个按钮改为叫调查问卷不是投票　开启调查问卷
+#   1 你主要进行的玩法是　匹配 钓鱼 委托 抽卡 闲聊 棋盘游戏 其他 (可多选)
+#   2 你最常待的区域是?　绯月岛 绯月房 星夜岛吧台 星夜岛舞台 包厢 (可多选)
+#   3 你更喜欢3.0地图(旧版)还是4.0的地图(现在)?　旧版 现在
+#   4 你更希望接下来新增/更新什么内容?　赌场 匹配 钓鱼 种田 抽卡 其他(可以在意见箱中提交)
+#   5 你清楚星屑的主要获取方式吗?　清楚 不清楚
+#   6 星屑主要的获取方式是每日运势,挂机每分钟/40,匹配中的各项活动
+#   7 吧台旁的墙上有意见箱 可以直接送达作者处
+#   8 每周五六日晚21:00都会有大型匹配活动
+#   感谢您的问卷回答!　答完奖励5k星屑5k星筹」
+# 6～8 是说明、不是题目：放在答完后的感谢页（线上问卷最多 5 题；感谢页旧版世界也显示）。
+# 「可多选」= 不限个数：第 1 题 7 项都能选、第 2 题 5 项都能选（世界里题目下面会自动写「可以多选」）；其他题单选。
+# chips 是 12-19 加的：旧版世界不认这一行、只发星屑，上传新版后答过的人进世界会补发星筹。
+id: 2
+reward: 5000
+chips: 5000
+minutes: 120
+title: 星夜吧调查问卷 | StarNight Bar Survey
+intro: 想听听大家的游玩习惯和意见。 | We'd like to hear how you play and what you think.
+thanks: <size=78%>星屑主要的获取方式：每日运势、挂机（每分钟 40）、匹配中的各项活动。\n吧台旁的墙上有意见箱，可以直接送达作者处。\n每周五、六、日晚 21:00 都会有大型匹配活动。</size>\n\n感谢您的问卷回答！ | <size=78%>The main ways to earn Stardust: Daily Fortune, staying online (40 per minute) and the activities in Match mode.\nThe Suggestion Box on the wall beside the bar goes straight to the author.\nThere is a big matching event every Friday, Saturday and Sunday at 21:00.</size>\n\nThank you for answering the survey!
+q: 你主要进行的玩法是？ | What do you mainly do here? | 7
+o: 匹配 | Match
+o: 钓鱼 | Fishing
+o: 委托 | Commissions
+o: 抽卡 | Card draws
+o: 闲聊 | Chatting
+o: 棋盘游戏 | Board games
+o: 其他 | Other
+q: 你最常待的区域是？ | Where do you spend the most time? | 5
+o: 绯月岛 | Crimson Moon Isle
+o: 绯月房 | Crimson Moon Suites
+o: 星夜岛吧台 | StarNight Isle Bar
+o: 星夜岛舞台 | StarNight Isle Stage
+o: 包厢 | Private Box
+q: 你更喜欢 3.0 地图（旧版）还是 4.0 地图（现在）？ | Do you prefer the 3.0 map (old) or the 4.0 map (current)?
+o: 旧版 | Old (3.0)
+o: 现在 | Current (4.0)
+q: 你更希望接下来新增 / 更新什么内容？ | What would you most like us to add or update next?
+o: 赌场 | Casino
+o: 匹配 | Match
+o: 钓鱼 | Fishing
+o: 种田 | Farming
+o: 抽卡 | Card draws
+o: 其他（可以在意见箱中提交） | Other (tell us in the Suggestion Box)
+q: 你清楚星屑的主要获取方式吗？ | Do you know the main ways to earn Stardust?
+o: 清楚 | Yes
+o: 不清楚 | No
