@@ -32,7 +32,7 @@ o: 绯月房 | Crimson Moon Suites
 o: 星夜岛吧台 | StarNight Isle Bar
 o: 星夜岛舞台 | StarNight Isle Stage
 o: 包厢 | Private Box
-q: 你更喜欢 3.0 地图（旧版）还是 4.0 地图（现在）？ | Do you prefer the 3.0 map (old) or the 4.0 map (current)?
+q: 你更喜欢 3.0 的主岛（旧版）还是 4.0 的主岛（现在）？ | Do you prefer the 3.0 main island (old) or the 4.0 main island (current)?
 o: 旧版 | Old (3.0)
 o: 现在 | Current (4.0)
 q: 你更希望接下来新增 / 更新什么内容？ | What would you most like us to add or update next?
