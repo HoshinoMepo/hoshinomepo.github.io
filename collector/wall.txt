@@ -2,7 +2,7 @@
 grid 12 4
 rows 22 21 21 21
 atlas 0 9dff91db
-atlas 1 af525039
+atlas 1 38cc2a9b
 card	188208824	星币IX	_Arima_
 card	846606291	皇帝	木 の 蜜
 card	205532362	恋人	SharKey_* ˊωˋ *
