@@ -1,8 +1,8 @@
 # StarNight Bar collector wall (members.ps1 wall): grid <cols> <rows>, rows <4 counts>, atlas <k> <version> | baked, then card<TAB>id<TAB>card<TAB>player
 grid 12 4
-rows 21 21 21 21
-atlas 0 91b3d7f7
-atlas 1 b9e99c0f
+rows 22 21 21 21
+atlas 0 9dff91db
+atlas 1 0c878178
 card	188208824	星币IX	_Arima_
 card	846606291	皇帝	木 の 蜜
 card	205532362	恋人	SharKey_* ˊωˋ *
@@ -87,3 +87,4 @@ card	326556646	死神	羊羊羊~
 card	1388338890	Untitled	九六六酱
 card	829765115	太阳	花园-粑粑
 card	1388682195	命运之轮	我不是yiu
+card	603580896	失意	仕弌shiyi
