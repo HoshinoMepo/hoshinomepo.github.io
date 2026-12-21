@@ -4,8 +4,8 @@ paper 1 - -
 paper 2 - -
 paper 3 2026-11-29 410480b4
 paper 4 2026-11-30 7184d184
-slot 0 img 4e286997
-slot 1 img 68d1fd14
+slot 0 img 9ba0c0ba
+slot 1 img dbea425a
 slot 2 off -
 slot 3 paper -
 slot 4 off -
