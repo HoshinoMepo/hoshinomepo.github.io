@@ -1,13 +1,13 @@
 # StarNight Bar stage playlist: on 0|1, count, song<TAB>slot<TAB>url<TAB>title. Slots after count repeat the songs.
 on 0
-count 3
+count 4
 song	1	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
 song	2	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
 song	3	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1QWPqedE89/	天天天国地獄国
-song	4	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
-song	5	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
-song	6	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1QWPqedE89/	天天天国地獄国
-song	7	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
-song	8	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
-song	9	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1QWPqedE89/	天天天国地獄国
-song	10	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
+song	4	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV19PQ6BYEvb/	BANG BANG BANG
+song	5	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
+song	6	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
+song	7	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1QWPqedE89/	天天天国地獄国
+song	8	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV19PQ6BYEvb/	BANG BANG BANG
+song	9	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
+song	10	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
