@@ -1,6 +1,6 @@
 # StarNight Bar stage playlist: on 0|1, count, song<TAB>slot<TAB>url<TAB>title. Slots after count repeat the songs.
 on 0
-count 8
+count 9
 song	1	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
 song	2	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
 song	3	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1QWPqedE89/	天天天国地獄国
@@ -9,5 +9,5 @@ song	5	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1Wv3e
 song	6	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1am4y1V7vf/	登神 GODS
 song	7	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1EW41167Yv/	登峰造极境 RISE
 song	8	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1Ri4y197xt/	Enemy
-song	9	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
-song	10	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1iP4y1Y7NE/	神っぽいな
+song	9	https://api.kipfel.link/v1/vrc?url=https://www.bilibili.com/video/BV1tB4y1E7oT/	I Really Want to Stay At Your House
+song	10	https://www.youtube.com/watch?v=9Zj0JOHJR-s	My Ordinary Life
