@@ -2,7 +2,7 @@
 grid 12 4
 rows 23 22 22 22
 atlas 0 5776acc6
-atlas 1 531484c4
+atlas 1 8adf2e0e
 card	188208824	星币IX	_Arima_
 card	846606291	皇帝	木 の 蜜
 card	205532362	恋人	SharKey_* ˊωˋ *
@@ -91,4 +91,4 @@ card	603580896	失意	仕弌shiyi
 card	2049463898	伊落玛丽	Duca喵~
 card	61012709	言灵审判	DinoT9S․
 card	1657932753	夜凌星星	-Ailing-
-card	1744045337	正义	海咲雪ゆき
+card	707571020	律喵死神	海咲雪ゆき
