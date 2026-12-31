@@ -1,16 +1,16 @@
 # StarNight Bar carousel TV posters: count <n>, then atlas <index> <version> (512x910, 4x2), then hd <index> <version> (1024x1820, 2x1)
-count 22
+count 21
 atlas 0 de4e0b03
-atlas 1 9400905b
-atlas 2 4384cf33
+atlas 1 e60b5aea
+atlas 2 01f240c6
 hd 0 b7b50a87
 hd 1 5ee514e7
 hd 2 6ef31095
 hd 3 e276a2f2
 hd 4 c8f29365
 hd 5 206cdb41
-hd 6 1ce6796a
-hd 7 c93fc9de
-hd 8 e8bf4a56
-hd 9 a65e2d66
-hd 10 ec434836
+hd 6 93002340
+hd 7 4d079f91
+hd 8 d027c294
+hd 9 fab6fc0e
+hd 10 42254216
